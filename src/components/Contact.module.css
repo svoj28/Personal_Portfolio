@@ -1,0 +1,56 @@
+.section { padding: 6rem var(--pad-x) 5rem; }
+.inner { max-width: var(--max-w); margin: 0 auto; }
+.label {
+  font-family: var(--mono); font-size: 0.72rem; color: var(--text3);
+  letter-spacing: 0.12em; text-transform: uppercase;
+  display: flex; align-items: center; gap: 0.6rem; margin-bottom: 1rem;
+}
+.label::after { content:''; flex:1; max-width:80px; height:1px; background:var(--border2); }
+.labelNum { color: var(--red); font-weight: 500; }
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5rem; align-items: start;
+}
+
+.heading {
+  font-family: var(--serif);
+  font-size: clamp(2rem, 3.5vw, 3rem);
+  font-weight: 400; line-height: 1.15; letter-spacing: -0.02em;
+  margin-bottom: 1.5rem;
+}
+.heading em { font-style: italic; color: var(--text2); }
+.body { font-size: 0.95rem; color: var(--text2); line-height: 1.8; margin-bottom: 1rem; }
+.emailBtn {
+  display: inline-flex; align-items: center; gap: 0.5rem;
+  background: var(--red); color: #fff;
+  font-family: var(--sans); font-size: 0.9rem; font-weight: 600;
+  padding: 0.75rem 1.75rem; border-radius: 8px; margin-top: 0.75rem;
+  transition: transform 0.15s, box-shadow 0.2s;
+}
+.emailBtn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(230,57,70,0.28);
+}
+
+.right { display: flex; flex-direction: column; gap: 0.75rem; }
+.linkCard {
+  display: flex; align-items: center; gap: 1rem;
+  background: var(--bg2); border: 1px solid var(--border);
+  border-radius: 10px; padding: 1rem 1.25rem;
+  transition: border-color 0.2s, transform 0.2s;
+}
+.linkCard:hover { border-color: var(--border2); transform: translateX(4px); }
+.linkCardPrimary { border-color: rgba(230,57,70,0.25); background: rgba(230,57,70,0.05); }
+.linkCardPrimary:hover { border-color: rgba(230,57,70,0.45); }
+
+.linkIcon { color: var(--text3); flex-shrink: 0; }
+.linkText { display: flex; flex-direction: column; gap: 0.1rem; flex: 1; }
+.linkLabel { font-size: 0.82rem; font-weight: 600; color: var(--text); }
+.linkValue { font-family: var(--mono); font-size: 0.72rem; color: var(--text3); }
+.linkArrow { color: var(--text3); font-size: 0.9rem; }
+
+@media (max-width: 780px) {
+  .grid { grid-template-columns: 1fr; gap: 3rem; }
+}

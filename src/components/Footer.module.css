@@ -1,0 +1,18 @@
+.footer {
+  border-top: 1px solid var(--border);
+  padding: 2rem var(--pad-x);
+  background: var(--bg);
+}
+.inner {
+  max-width: var(--max-w); margin: 0 auto;
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 1rem; flex-wrap: wrap;
+}
+.logo {
+  font-family: var(--mono); font-size: 0.95rem; font-weight: 500;
+}
+.bracket { color: var(--red); }
+.copy, .stack {
+  font-family: var(--mono); font-size: 0.72rem; color: var(--text3);
+  letter-spacing: 0.04em;
+}
